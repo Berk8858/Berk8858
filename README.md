@@ -26,18 +26,18 @@
 
 ## 📦 Projeler
 
-| Proje | Açıklama | Port |
-|-------|----------|------|
-| 🌐 **birolkurnaz.com** | Ana web sitesi | 8080 |
-| 🔐 **Portal** | Güvenli giriş kapısı | 8085 |
-| 💬 **Berk Chat** | Sohbet arayüzü | 8086 |
-| 📊 **Speedtest** | İnternet hız testi | 8087 |
-| 🎬 **Berk Media** | Film arama/izleme | - |
-| 📸 **Immich** | Fotoğraf arsivi | 2283 |
-| 🏠 **Home Assistant** | Ev otomasyonu | 8123 |
-| 🖥️ **Jellyfin** | Medya sunucu | 8096 |
-| 📡 **UniFi Controller** | AP yönetimi | 8443 |
-| 🔍 **Uptime Kuma** | Servis izleme | 3001 |
+| Proje | Açıklama |
+|-------|----------|
+| 🌐 **birolkurnaz.com** | Ana web sitesi |
+| 🔐 **Portal** | Güvenli giriş kapısı |
+| 💬 **Berk Chat** | Sohbet arayüzü |
+| 📊 **Speedtest** | İnternet hız testi |
+| 🎬 **Berk Media** | Film arama/izleme |
+| 📸 **Immich** | Fotoğraf arsivi |
+| 🏠 **Home Assistant** | Ev otomasyonu |
+| 🖥️ **Jellyfin** | Medya sunucu |
+| 📡 **UniFi Controller** | AP yönetimi |
+| 🔍 **Uptime Kuma** | Servis izleme |
 
 ---
 
@@ -49,15 +49,13 @@
 │         *.birolkurnaz.com → Sunucu          │
 ├─────────────────────────────────────────────┤
 │         Mint Server (Debian 12)             │
-│         192.168.2.7 / Tailscale             │
 │  ┌─────────┐  ┌─────────┐  ┌─────────┐     │
 │  │ Docker  │  │  Pi-hole│  │  UFW    │     │
 │  │ 20+     │  │   DNS   │  │ Firewall│     │
-│  │ container│  │  :53    │  │         │     │
+│  │ container│  │         │  │         │     │
 │  └─────────┘  └─────────┘  └─────────┘     │
 ├─────────────────────────────────────────────┤
 │           Fedora Workstation 44             │
-│         192.168.2.11 / Tailscale             │
 │  ┌─────────┐  ┌─────────┐  ┌─────────┐     │
 │  │ OpenCode│  │   Kali  │  │ Win10   │     │
 │  │   AI    │  │   VM    │  │   VM    │     │
